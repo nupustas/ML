@@ -1,0 +1,2 @@
+- Paleidimui reikalingas tik A30.csv.
+- Galima paleisti bet kuria tvarka, nepriklausomai vieną nuo kito.
