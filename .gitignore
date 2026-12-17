@@ -2,3 +2,13 @@
 .Rhistory
 .RData
 .Ruserdata
+bendras_meta_id_class.csv
+erdve_originali.csv
+erdve_pca_5d.csv
+erdve_pca_2d.csv
+erdve_tsne_2d.csv
+stabilumo_imtys_80proc.rds
+
+Kmeans_rezultatai/
+grafikai/
+rez_*.csv
