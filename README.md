@@ -1,2 +1,7 @@
-- Paleidimui reikalingas tik A30.csv.
-- Galima paleisti bet kuria tvarka, nepriklausomai vieną nuo kito.
+- Paleidimui reikalingas tik duomenų failas `A30.csv`.
+- Kiekvieną R skriptą galima paleisti atskirai, bet kuria tvarka.
+- Paleidžiant bet kurį skriptą, paprašius pasirinkti failą, reikia nurodyti `A30.csv`.
+- Programos vykdymas gali užtrukti, priklausomai nuo kompiuterio:
+  - `01_PCA_MDS.R` – apie 1 val.
+  - `02_tSNE.R` – apie 8 min.
+  - `03_UMAP.R` – apie 27 min.
