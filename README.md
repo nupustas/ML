@@ -1,9 +1,8 @@
-- Paleidimui reikalingi duomenys_4darbas_3960.csv, train_test_indeksai.rds ir cv_folds_5.rds.
+# 4 laboratorinis darbas
 
-- Pagrindiniai algoritmai: knn.R, bayes.R ir miskas.R.
-
-- knn.R papildomai naudoja bendros_metrikos.R.
-
-- Galima paleisti atskirai, bet kuria tvarka.
-
-- PozymiuTyrimas.R – požymių tyrimas atsitiktiniame miške.
+- Paleidimui reikalingas tik pradinis duomenų failas `A30.csv`.
+- Pagrindiniai algoritmai: `knn.R`, `bayes.R` ir `miskas.R`.
+- `bendros_metrikos.R` – bendros vertinimo funkcijos.
+- `PozymiuTyrimas.R` – papildomas požymių tyrimas.
+- Trūkstami duomenų ir RDS failai automatiškai sugeneruojami paleidus bet kurį iš trijų pagrindinių algoritmų.
+- Pagrindinius algoritmus galima paleisti atskirai, bet kuria tvarka.

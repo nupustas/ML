@@ -1,3 +1,8 @@
 .RData
 .Rhistory
 .Rproj.user/
+*.Rproj
+
+duomenys_4darbas_3960.csv
+train_test_indeksai.rds
+cv_folds_5.rds
